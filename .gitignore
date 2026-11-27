@@ -1,23 +1,14 @@
-# Arquivos de desenvolvimento
 .vscode/
 __pycache__/
 *.pyc
-
-# Testes e resultados
 smoke-test.js
 servidor-grj.py
 testes/
 resultados/
 *.log
-
-# Configuracoes privadas
 .env
 .env.*
 env
-
-# Arquivos compactados
 *.zip
-
-# Sistema operacional
 .DS_Store
 Thumbs.db
