@@ -38,7 +38,7 @@ for (const [id, name, price, description] of selected) {
     const card = addCard($('services'), name, `${description} · ${money(price)} por mês`);
     if (['financeiro', 'estoque', 'clientes', 'relatorios'].includes(id)) {
         const link = document.createElement('a');
-        link.href = '../essencia-inicial/';
+        link.href = './essencia/';
         link.textContent = 'Abrir demonstração do Essência';
         card.append(link);
     }
