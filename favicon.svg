@@ -1,0 +1,30 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 48 48"
+>
+    <!-- Fundo -->
+    <rect
+        width="48"
+        height="48"
+        rx="10"
+        fill="#0b2537"
+    />
+
+    <!-- Contorno -->
+    <rect
+        x="5"
+        y="5"
+        width="38"
+        height="38"
+        rx="8"
+        fill="none"
+        stroke="#51dfcd"
+        stroke-width="2"
+    />
+
+    <!-- Símbolo da empresa -->
+    <path
+        d="M12 13 H34 L25 23 H34 L23 35 H12 L22 24 H12 Z"
+        fill="#51dfcd"
+    />
+</svg>

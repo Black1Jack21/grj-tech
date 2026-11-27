@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+        name="description"
+        content="A GRJ-Tech desenvolve softwares de gestão, chatbots personalizados e soluções de automação para pequenos negócios."
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b2537"
+    >
+
+    <title>GRJ-Tech | Soluções para empresas</title>
+
+    <!-- Identidade visual -->
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="./favicon.svg"
+    >
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Scripts da aplicação -->
+    <script defer src="common.js"></script>
+    <script defer src="app.js"></script>
+</head>
+    <body class="storefront">
+        <a class="skip" href="#main">
+            Ir ao conteúdo
+        </a>
+        <header class="top-mode expanded menu-initial">
+            <div class="wrap nav">
+                <button class="brand-toggle" id="menu" aria-label="Abrir menu GRJ-Tech" aria-controls="navigation prefs" aria-expanded="false">
+                    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+                        <rect x="2" y="2" width="44" height="44" rx="10" fill="#082438" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 13 H34 L25 23 H34 L23 35 H12 L22 24 H12 Z" fill="currentColor"/>
+                    </svg>
+                    <span class="brand-label">GRJ-Tech</span>
+                </button>
+                <nav aria-label="Menu principal" id="navigation">
+                    <a href="index.html#inicio">Início</a>
+                    <a href="#solucoes">
+                        Soluções
+                    </a>
+                    <a href="#planos">
+                        Planos
+                    </a>
+                    <a href="#sobre">
+                        Sobre nós
+                    </a>
+                    <a href="#contato">
+                        Contato
+                    </a>
+                    <a href="cliente.html">
+                        Área do cliente
+                    </a>
+                </nav>
+                <button aria-controls="prefs" aria-expanded="false" id="access">
+                    Acessibilidade
+                </button>
+            </div>
+            <div class="wrap prefs" hidden="" id="prefs">
+                <button id="font">
+                    Aumentar texto
+                </button>
+                <button id="contrast">
+                    Alto contraste
+                </button>
+                <button id="simple">
+                    Modo simplificado
+                </button>
+                <button id="reset">
+                    Restaurar padrão
+                </button>
+            </div>
+        </header>
+        <main id="main">
+            <section class="hero" id="inicio">
+                <div class="wrap hero-grid">
+                    <div>
+                        <p class="eyebrow">
+                            TECNOLOGIA PARA PEQUENOS NEGÓCIOS
+                        </p>
+                        <h1>
+                            Mais tempo para o seu negócio.
+                        </h1>
+                        <p class="lead">
+                            Softwares de gestão e chatbots personalizados para simplificar sua rotina, organizar sua empresa e melhorar o atendimento.
+                        </p>
+                        <a class="btn" href="#solucoes">
+                            Conheça nossas soluções
+                        </a>
+                        <a class="btn secondary" href="#planos">
+                            Monte seu plano
+                        </a>
+                    </div>
+                    <aside aria-label="Exemplos de soluções" class="hero-preview">
+                        <span class="tag">
+                            SOLUÇÕES PARA SUA ROTINA
+                        </span>
+                        <h2>
+                            Gestão e atendimento, juntos.
+                        </h2>
+                        <div class="preview-row">
+                            <span aria-hidden="true" class="symbol">
+                                ▦
+                            </span>
+                            <div>
+                                <strong>
+                                    Organize sua empresa
+                                </strong>
+                                <p>
+                                    Estoque, vendas e finanças.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="preview-row">
+                            <span aria-hidden="true" class="symbol">
+                                ☏
+                            </span>
+                            <div>
+                                <strong>
+                                    Atenda melhor
+                                </strong>
+                                <p>
+                                    Chatbots e automação.
+                                </p>
+                            </div>
+                        </div>
+                        <a href="#planos">
+                            Personalize sua solução →
+                        </a>
+                    </aside>
+                </div>
+            </section>
+            <section class="wrap section" id="solucoes">
+                <p class="eyebrow">
+                    NOSSOS PRODUTOS
+                </p>
+                <h2>
+                    Tecnologia que se adapta a você
+                </h2>
+                <div class="grid">
+                    <article>
+                        <span aria-hidden="true" class="symbol">
+                            ▦
+                        </span>
+                        <span class="tag">
+                            Gestão empresarial
+                        </span>
+                        <h3>
+                            Essência
+                        </h3>
+                        <p>
+                            Organize estoque, vendas, clientes, pedidos e finanças em um único sistema.
+                        </p>
+                        <a data-module="financeiro" href="#planos">
+                            Personalizar solução
+                        </a>
+                        <a href="../essencia-inicial/" rel="noopener" target="_blank">
+                            Abrir Essência local (nova aba)
+                        </a>
+                        <small>
+                            Disponível quando o Essência está na pasta vizinha.
+                        </small>
+                    </article>
+                    <article>
+                        <span aria-hidden="true" class="symbol">
+                            ☏
+                        </span>
+                        <span class="tag">
+                            Atendimento automatizado
+                        </span>
+                        <h3>
+                            Chatbots personalizados
+                        </h3>
+                        <p>
+                            Responda dúvidas, apresente produtos e encaminhe clientes para atendimento humano.
+                        </p>
+                        <a href="#demo">
+                            Experimentar demonstração
+                        </a>
+                    </article>
+                    <article>
+                        <span aria-hidden="true" class="symbol">
+                            ↔
+                        </span>
+                        <span class="tag">
+                            Sob medida
+                        </span>
+                        <h3>
+                            Automação e integrações
+                        </h3>
+                        <p>
+                            Reduza tarefas repetitivas com soluções adaptadas à rotina da sua empresa.
+                        </p>
+                        <a href="#contato">
+                            Solicitar orçamento
+                        </a>
+                    </article>
+                </div>
+            </section>
+            <section class="section tinted" id="planos">
+                <div class="wrap">
+                    <p class="eyebrow">
+                        CONTRATAÇÃO MODULAR
+                    </p>
+                    <h2>
+                        Monte seu plano
+                    </h2>
+                    <p>
+                        Escolha somente os recursos de que precisa. Valores ilustrativos, sujeitos a orçamento.
+                    </p>
+                    <div class="presets plan-options">
+                        <button data-plan="basico">
+                            Básico
+                            <small>
+                                Finanças e estoque
+                            </small>
+                        </button>
+                        <button data-plan="intermediario">
+                            Intermediário
+                            <small>
+                                Gestão e relatórios
+                            </small>
+                        </button>
+                        <button data-plan="premium">
+                            Premium
+                            <small>
+                                Todos os módulos e suporte
+                            </small>
+                        </button>
+                    </div>
+                    <p id="plan-status" role="status">
+                    </p>
+                    <div class="split">
+                        <fieldset>
+                            <legend>
+                                Módulos disponíveis
+                            </legend>
+                            <div id="modules">
+                            </div>
+                            <label class="option">
+                                <input id="support" type="checkbox"/>
+                                Suporte prioritário
+                                <span>
+                                    R$ 29,90
+                                </span>
+                            </label>
+                        </fieldset>
+                        <aside class="summary">
+                            <h3>
+                                Sua solução
+                            </h3>
+                            <p id="count">
+                            </p>
+                            <output aria-live="polite" id="total">
+                            </output>
+                            <p>
+                                por mês · estimativa
+                            </p>
+                            <a class="btn" href="#revisao" id="quote">
+                                Revisar seleção
+                            </a>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+            <section class="wrap section" hidden="" id="revisao">
+                <h2>
+                    Revise sua solução
+                </h2>
+                <div class="panel">
+                    <ul id="review-items">
+                    </ul>
+                    <p>
+                        <strong>
+                            Total mensal estimado:
+                            <span id="review-total">
+                            </span>
+                        </strong>
+                    </p>
+                    <p>
+                        Sem cobrança ou contratação real.
+                    </p>
+                    <a href="#planos">
+                        Alterar módulos
+                    </a>
+                    <a class="btn" href="#contato" id="confirm-quote">
+                        Continuar para orçamento
+                    </a>
+                </div>
+            </section>
+            <section class="wrap section" id="demo">
+                <h2>
+                    Experimente um chatbot
+                </h2>
+                <p>
+                    Exemplo interativo de atendimento comercial, com respostas predefinidas. Não utiliza IA externa.
+                </p>
+                <div class="chat">
+                    <div aria-live="polite" id="messages" role="log">
+                        <p class="bubble">
+                            Olá! Sou o assistente demonstrativo da GRJ-Tech. Como posso ajudar?
+                        </p>
+                    </div>
+                    <div class="presets">
+                        <button data-question="planos">
+                            Conhecer planos
+                        </button>
+                        <button data-question="estoque">
+                            Software de estoque
+                        </button>
+                        <button data-question="atendente">
+                            Falar com atendente
+                        </button>
+                    </div>
+                    <form id="chat-form">
+                        <label for="message">
+                            Sua mensagem
+                        </label>
+                        <div class="inline">
+                            <input autocomplete="off" id="message" required=""/>
+                            <button class="btn">
+                                Enviar
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+            <section class="section tinted" id="sobre">
+                <div class="wrap">
+                    <h2>
+                        Sobre a GRJ-Tech
+                    </h2>
+                    <p>
+                        Desenvolvemos softwares de gestão e chatbots personalizados para pequenos negócios, com foco em simplicidade, acessibilidade e soluções modulares.
+                    </p>
+                    <h3>
+                        Perguntas frequentes
+                    </h3>
+                    <details>
+                        <summary>
+                            Posso escolher apenas alguns módulos?
+                        </summary>
+                        <p>
+                            Sim. O simulador permite personalizar a seleção.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>
+                            Os preços são definitivos?
+                        </summary>
+                        <p>
+                            Não. São estimativas demonstrativas, sujeitas a orçamento.
+                        </p>
+                    </details>
+                    <details>
+                        <summary>
+                            O chatbot utiliza inteligência artificial?
+                        </summary>
+                        <p>
+                            A demonstração usa respostas predefinidas. Soluções personalizadas podem ser discutidas com a equipe.
+                        </p>
+                    </details>
+                </div>
+            </section>
+            <section class="wrap section" id="contato">
+                <h2>
+                    Vamos conversar sobre sua empresa?
+                </h2>
+                <p>
+                    Prepare uma solicitação de orçamento. Neste protótipo, ela não será enviada a um servidor.
+                </p>
+                <form class="panel" id="contact">
+                    <label for="company">
+                        Nome da empresa (fictício)
+                    </label>
+                    <input id="company" required=""/>
+                    <label for="kind">
+                        Tipo de atendimento
+                    </label>
+                    <select id="kind">
+                        <option>
+                            Orçamento comercial
+                        </option>
+                        <option>
+                            Suporte técnico
+                        </option>
+                    </select>
+                    <label for="need">
+                        O que sua empresa precisa?
+                    </label>
+                    <textarea id="need" required="" rows="4"></textarea>
+                    <button class="btn">
+                        Gerar solicitação
+                    </button>
+                    <p id="result" role="status">
+                    </p>
+                </form>
+                <div class="panel history">
+                    <h3>
+                        Solicitações demonstrativas neste navegador
+                    </h3>
+                    <ul id="history">
+                    </ul>
+                    <button id="clear-history" type="button">
+                        Limpar histórico
+                    </button>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap">
+                <div class="footer-grid">
+                    <div>
+                        <strong>
+                            GRJ-Tech
+                        </strong>
+                        <p>
+                            Softwares e chatbots personalizados.
+                        </p>
+                        <small>
+                            Protótipo acadêmico · v0.5.1
+                        </small>
+                    </div>
+                    <div>
+                        <a href="#solucoes">
+                            Soluções
+                        </a>
+                        <a href="#planos">
+                            Planos
+                        </a>
+                        <a href="#contato">
+                            Contato
+                        </a>
+                        <a href="cliente.html">
+                            Área do cliente
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

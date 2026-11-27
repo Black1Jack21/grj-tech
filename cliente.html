@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <meta
+        name="description"
+        content="Área do cliente GRJ-Tech. Consulte seus serviços, planos, solicitações e configurações em um ambiente demonstrativo."
+    >
+
+    <meta
+        name="theme-color"
+        content="#0b2537"
+    >
+
+    <title>Área do cliente | GRJ-Tech</title>
+
+    <!-- Identidade visual -->
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="./favicon.svg"
+    >
+
+    <!-- Folha de estilos -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Scripts da aplicação -->
+    <script defer src="common.js"></script>
+    <script defer src="client.js"></script>
+</head>
+    <body class="client-page">
+        <a class="skip" href="#main">
+            Ir ao conteúdo
+        </a>
+        <header class="top-mode expanded menu-initial">
+            <div class="wrap nav">
+                <button class="brand-toggle" id="menu" aria-label="Abrir menu GRJ-Tech" aria-controls="navigation prefs" aria-expanded="false">
+                    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true">
+                        <rect x="2" y="2" width="44" height="44" rx="10" fill="#082438" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 13 H34 L25 23 H34 L23 35 H12 L22 24 H12 Z" fill="currentColor"/>
+                    </svg>
+                    <span class="brand-label">GRJ-Tech</span>
+                </button>
+                <nav aria-label="Menu principal" id="navigation">
+                    <a href="index.html#inicio">Início</a>
+                    <a href="index.html#solucoes">
+                        Soluções
+                    </a>
+                    <a href="index.html#planos">
+                        Planos
+                    </a>
+                    <a href="index.html#contato">
+                        Contato
+                    </a>
+                    <a href="cliente.html">
+                        Área do cliente
+                    </a>
+                </nav>
+                <button aria-controls="prefs" aria-expanded="false" id="access">
+                    Acessibilidade
+                </button>
+            </div>
+            <div class="wrap prefs" hidden="" id="prefs">
+                <button id="font">
+                    Aumentar texto
+                </button>
+                <button id="contrast">
+                    Alto contraste
+                </button>
+                <button id="simple">
+                    Modo simplificado
+                </button>
+                <button id="reset">
+                    Restaurar padrão
+                </button>
+            </div>
+        </header>
+        <main id="main">
+            <section class="section tinted" id="cliente">
+                <div class="wrap">
+                    <h2>
+                        Área do cliente
+                    </h2>
+                    <p>
+                        Conheça o fluxo de acesso e gerenciamento dos serviços contratados. Ambiente fictício, sem autenticação real.
+                    </p>
+                    <div class="panel" id="login">
+                        <button class="btn" id="enter">
+                            Acessar conta de demonstração
+                        </button>
+                    </div>
+                    <div class="panel" hidden="" id="mfa">
+                        <h3>
+                            Verificação em duas etapas
+                        </h3>
+                        <p>
+                            Para esta demonstração, use o código 123456.
+                        </p>
+                        <form id="verify">
+                            <label for="code">
+                                Código de verificação
+                            </label>
+                            <input id="code" inputmode="numeric" maxlength="6" required=""/>
+                            <button class="btn">
+                                Verificar
+                            </button>
+                            <p id="error" role="alert">
+                            </p>
+                        </form>
+                    </div>
+                    <div class="dashboard" hidden id="dashboard">
+                        <aside class="dashboard-sidebar" aria-label="Navegação do painel">
+                            <button id="sidebar-toggle" aria-label="Expandir ou recolher menu" aria-expanded="false" aria-controls="dashboard-nav"><svg viewBox="0 0 48 48" width="32" height="32" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="10" fill="#082438" stroke="#51dfcd" stroke-width="2"/><path d="M12 13 H34 L25 23 H34 L23 35 H12 L22 24 H12 Z" fill="#51dfcd"/></svg><span>GRJ-Tech</span></button>
+                            <nav id="dashboard-nav" aria-label="Área do cliente">
+                                <button data-view="overview" aria-label="Visão geral"><span aria-hidden="true">⌂</span><span>Visão geral</span></button>
+                                <button data-view="products" aria-label="Meus serviços"><span aria-hidden="true">▦</span><span>Meus serviços</span></button>
+                                <button data-view="plan" aria-label="Meu plano"><span aria-hidden="true">$</span><span>Meu plano</span></button>
+                                <button data-view="requests" aria-label="Solicitações"><span aria-hidden="true">≡</span><span>Solicitações</span></button>
+                                <button data-view="support" aria-label="Suporte"><span aria-hidden="true">?</span><span>Suporte</span></button>
+                                <button data-view="settings" aria-label="Configurações"><span aria-hidden="true">⚙</span><span>Configurações</span></button>
+                            </nav>
+                            <button id="client-access" aria-label="Acessibilidade" aria-expanded="false" aria-controls="prefs"><span aria-hidden="true">◉</span><span>Acessibilidade</span></button>
+                            <div id="client-prefs-slot"></div>
+                            <a class="sidebar-return" href="index.html" aria-label="Voltar à vitrine"><span aria-hidden="true">←</span><span>Voltar à vitrine</span></a>
+                            <button id="logout" aria-label="Sair">↪ <span>Sair</span></button>
+                        </aside>
+                        <div class="dashboard-content">
+                            <section data-panel="overview">
+                                <h2 id="welcome" tabindex="-1">Visão geral</h2>
+                                <p>Ambiente demonstrativo. Nenhum serviço foi contratado de verdade.</p>
+                                <div class="dashboard-metrics">
+                                    <article><h3>Plano simulado</h3><p id="plan-name"></p></article>
+                                    <article><h3>Mensalidade estimada</h3><p id="monthly"></p></article>
+                                    <article><h3>Serviços selecionados</h3><p id="service-count"></p></article>
+                                    <article><h3>Solicitações locais</h3><p id="request-count"></p></article>
+                                </div>
+                            </section>
+                            <section data-panel="products" hidden>
+                                <h2 tabindex="-1">Meus serviços</h2>
+                                <div id="services" class="service-list"></div>
+                            </section>
+                            <section data-panel="plan" hidden>
+                                <h2 tabindex="-1">Meu plano</h2>
+                                <p id="plan-detail"></p>
+                                <a class="btn" href="index.html#planos">Alterar seleção no simulador</a>
+                            </section>
+                            <section data-panel="requests" hidden>
+                                <h2 tabindex="-1">Solicitações</h2>
+                                <div id="client-requests" class="service-list"></div>
+                            </section>
+                            <section data-panel="support" hidden>
+                                <h2 tabindex="-1">Suporte técnico</h2>
+                                <form id="ticket-form">
+                                    <label for="ticket">Descreva a dificuldade (dados fictícios)</label>
+                                    <textarea id="ticket" required maxlength="1000"></textarea>
+                                    <button class="btn">Registrar chamado</button>
+                                    <p id="ticket-status" role="status"></p>
+                                </form>
+                            </section>
+                            <section data-panel="settings" hidden>
+                                <h2 tabindex="-1">Configurações</h2>
+                                <form id="company-form">
+                                    <label for="company-name">Nome fictício da empresa</label>
+                                    <input id="company-name" required maxlength="80"/>
+                                    <button class="btn">Salvar</button>
+                                    <p id="company-status" role="status"></p>
+                                </form>
+                                <p>As preferências de acessibilidade estão no menu lateral.</p>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap">
+                <a href="index.html">
+                    Voltar à vitrine GRJ-Tech
+                </a>
+                <p>
+                    Ambiente demonstrativo · v0.5.1
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>
